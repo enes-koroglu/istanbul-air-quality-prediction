@@ -2,9 +2,7 @@
 
 ## Project Overview
 
-This project aims to predict next-day PM2.5 concentrations
-across 10 districts of Istanbul using historical air
-pollution and meteorological measurements.
+This project aims to classify air quality into five AQI categories (Good, Fair, Moderate, Poor, and Very Poor) across Istanbul using meteorological data and engineered features. It also investigates the spatial generalization capability of machine learning models by training on different districts and evaluating their performance on an unseen district, Kartal.
 
 The project also investigates whether meteorological
 variables improve prediction performance.
@@ -26,7 +24,7 @@ The dataset contains:
 - 10 districts
 - Measurements from March 2025 to April 2026
 
-Target variable: Next-day PM2.5 concentration
+Target variable: AQI Label
 
 ## Technologies
 
