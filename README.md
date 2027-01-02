@@ -60,7 +60,7 @@ The dataset includes air quality measurements and meteorological information use
 ## Repository Structure
 
 - `data/`: Original dataset and source information
-- `notebooks/`: Jupyter notebooks for data loading, EDA, feature engineering, model training, evaluation, and ablation experiments
+- `notebooks/`: End-to-end experimental notebook (`istanbul_aqi_end_to_end_pipeline.ipynb`) covering data loading, EDA, stale-sensor diagnostics, feature engineering, spatial generalization (Protocols A & B), ablation experiments (E5), regional transfer (E6), and error analysis
 - `src/`: Reusable Python source code
 - `reports/`: Reports, figures, experimental results, and analysis tables
 - `requirements.txt`: Project dependencies
@@ -68,7 +68,7 @@ The dataset includes air quality measurements and meteorological information use
 
 ## How to Run
 
-1. Open the relevant notebook in Google Colab.
+1. Open `notebooks/istanbul_aqi_end_to_end_pipeline.ipynb` in Google Colab (or click the **Open in Colab** badge at the top of the notebook).
 2. Run the notebook cells in order.
 3. Load the dataset directly from GitHub.
 4. Inspect the dataset structure, missing values, and class distribution.
