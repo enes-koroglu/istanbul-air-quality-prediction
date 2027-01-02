@@ -52,8 +52,10 @@ The dataset includes air quality measurements and meteorological information use
 - Pandas
 - NumPy
 - Matplotlib
+- Seaborn
 - Scikit-learn
 - XGBoost
+- Statsmodels
 - GitHub
 - Jupyter Notebook
 
@@ -153,7 +155,7 @@ Removing class balancing increases HistGradientBoosting Macro-F1 to 0.9202, alth
 
 ## Reproducibility
 
-- Random seed: 42
+- Random seeds: 42 (primary seed; multi-seed robustness experiments also evaluate seeds 42, 123, and 456)
 - Python environment and dependencies are documented in `requirements.txt`.
 - Dataset source and license are provided above.
 - Experimental notebooks contain the data processing, feature construction, model training, and evaluation workflow.
